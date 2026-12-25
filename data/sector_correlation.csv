@@ -1,0 +1,122 @@
+sector_a,sector_b,correlation
+Basic Materials,Basic Materials,1
+Basic Materials,Consumer Discretionary,0.45723
+Basic Materials,Consumer Staples,0.378125
+Basic Materials,Energy,0.465416
+Basic Materials,Financials,0.58809
+Basic Materials,Health Care,0.297952
+Basic Materials,Industrials,0.588352
+Basic Materials,Real Estate,0.378744
+Basic Materials,Technology,0.338434
+Basic Materials,Telecommunications,0.336117
+Basic Materials,Utilities,0.311202
+Consumer Discretionary,Basic Materials,0.45723
+Consumer Discretionary,Consumer Discretionary,1
+Consumer Discretionary,Consumer Staples,0.660934
+Consumer Discretionary,Energy,0.406657
+Consumer Discretionary,Financials,0.818845
+Consumer Discretionary,Health Care,0.46592
+Consumer Discretionary,Industrials,0.785999
+Consumer Discretionary,Real Estate,0.664641
+Consumer Discretionary,Technology,0.604418
+Consumer Discretionary,Telecommunications,0.534954
+Consumer Discretionary,Utilities,0.451242
+Consumer Staples,Basic Materials,0.378125
+Consumer Staples,Consumer Discretionary,0.660934
+Consumer Staples,Consumer Staples,1
+Consumer Staples,Energy,0.387539
+Consumer Staples,Financials,0.630254
+Consumer Staples,Health Care,0.579516
+Consumer Staples,Industrials,0.621402
+Consumer Staples,Real Estate,0.532163
+Consumer Staples,Technology,0.492726
+Consumer Staples,Telecommunications,0.550491
+Consumer Staples,Utilities,0.570919
+Energy,Basic Materials,0.465416
+Energy,Consumer Discretionary,0.406657
+Energy,Consumer Staples,0.387539
+Energy,Energy,1
+Energy,Financials,0.509761
+Energy,Health Care,0.320035
+Energy,Industrials,0.470836
+Energy,Real Estate,0.284223
+Energy,Technology,0.276104
+Energy,Telecommunications,0.39725
+Energy,Utilities,0.307285
+Financials,Basic Materials,0.58809
+Financials,Consumer Discretionary,0.818845
+Financials,Consumer Staples,0.630254
+Financials,Energy,0.509761
+Financials,Financials,1
+Financials,Health Care,0.485269
+Financials,Industrials,0.82402
+Financials,Real Estate,0.659794
+Financials,Technology,0.610166
+Financials,Telecommunications,0.567072
+Financials,Utilities,0.469931
+Health Care,Basic Materials,0.297952
+Health Care,Consumer Discretionary,0.46592
+Health Care,Consumer Staples,0.579516
+Health Care,Energy,0.320035
+Health Care,Financials,0.485269
+Health Care,Health Care,1
+Health Care,Industrials,0.523163
+Health Care,Real Estate,0.391499
+Health Care,Technology,0.446612
+Health Care,Telecommunications,0.412336
+Health Care,Utilities,0.443779
+Industrials,Basic Materials,0.588352
+Industrials,Consumer Discretionary,0.785999
+Industrials,Consumer Staples,0.621402
+Industrials,Energy,0.470836
+Industrials,Financials,0.82402
+Industrials,Health Care,0.523163
+Industrials,Industrials,1
+Industrials,Real Estate,0.600509
+Industrials,Technology,0.640202
+Industrials,Telecommunications,0.496037
+Industrials,Utilities,0.466465
+Real Estate,Basic Materials,0.378744
+Real Estate,Consumer Discretionary,0.664641
+Real Estate,Consumer Staples,0.532163
+Real Estate,Energy,0.284223
+Real Estate,Financials,0.659794
+Real Estate,Health Care,0.391499
+Real Estate,Industrials,0.600509
+Real Estate,Real Estate,1
+Real Estate,Technology,0.472891
+Real Estate,Telecommunications,0.4539
+Real Estate,Utilities,0.497135
+Technology,Basic Materials,0.338434
+Technology,Consumer Discretionary,0.604418
+Technology,Consumer Staples,0.492726
+Technology,Energy,0.276104
+Technology,Financials,0.610166
+Technology,Health Care,0.446612
+Technology,Industrials,0.640202
+Technology,Real Estate,0.472891
+Technology,Technology,1
+Technology,Telecommunications,0.379187
+Technology,Utilities,0.400743
+Telecommunications,Basic Materials,0.336117
+Telecommunications,Consumer Discretionary,0.534954
+Telecommunications,Consumer Staples,0.550491
+Telecommunications,Energy,0.39725
+Telecommunications,Financials,0.567072
+Telecommunications,Health Care,0.412336
+Telecommunications,Industrials,0.496037
+Telecommunications,Real Estate,0.4539
+Telecommunications,Technology,0.379187
+Telecommunications,Telecommunications,1
+Telecommunications,Utilities,0.462548
+Utilities,Basic Materials,0.311202
+Utilities,Consumer Discretionary,0.451242
+Utilities,Consumer Staples,0.570919
+Utilities,Energy,0.307285
+Utilities,Financials,0.469931
+Utilities,Health Care,0.443779
+Utilities,Industrials,0.466465
+Utilities,Real Estate,0.497135
+Utilities,Technology,0.400743
+Utilities,Telecommunications,0.462548
+Utilities,Utilities,1
